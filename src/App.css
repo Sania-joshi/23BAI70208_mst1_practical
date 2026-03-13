@@ -1,0 +1,23 @@
+/* App Container Styles */
+.app {
+  width: 100%;
+  min-height: 100vh;
+  background:
+    radial-gradient(900px circle at 15% 0%, var(--accent-bg), transparent 55%),
+    radial-gradient(1000px circle at 95% 15%, var(--accent-bg), transparent 58%),
+    var(--bg);
+  display: flex;
+  flex: 1;
+}
+
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
