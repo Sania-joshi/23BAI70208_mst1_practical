@@ -1,3 +1,5 @@
+# 23BAI70208_mst1_practical
+
 # React MST - API Data Fetching Task
 
 This project demonstrates a complete React application that fetches user data from an external API using React Hooks and displays it in an interactive, responsive list.
